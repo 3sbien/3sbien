@@ -18,7 +18,7 @@ In one monthly close, **180 daily reports from six locations** were consolidated
 | --- | --- |
 | Which instructor needs follow-up today? | [Instructor operations prototype](https://github.com/3sbien/qabum.github.io/tree/main/daass) · Checklists, exceptions and decisions using demo data. |
 | What happens between checkout and payment confirmation? | [Second Round](https://github.com/3sbien/qabum-marketplace-o1) · Order status, proof of payment and staff review. |
-| How did the marketplace evolve? | [Qabum V2](https://github.com/3sbien/Qabum_Marketplace_v2) and [V3](https://github.com/3sbien/Qabum_Marketplace_v3) · Early business forms and a later sign-in flow. |
+| How did the marketplace evolve? | [Qabum V2](https://github.com/3sbien/Qabum_Marketplace_v2) and [V3](https://github.com/3sbien/Qabum_Marketplace_v3) · Planned business forms and a later sign-in flow. |
 
 ## How I work with AI
 
